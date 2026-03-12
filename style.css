@@ -1,0 +1,22 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    margin: 0;
+}
+
+#box {
+    width: 150px;
+    height: 150px;
+    border: 2px solid #555;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.5s, transform 0.3s;
+}
+
+#box.active {
+    background: linear-gradient(135deg, #230063, #0055ff);
+    transform: scale(1.05); 
+}
